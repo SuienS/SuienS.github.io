@@ -89,8 +89,9 @@ cv:
         end_date: 2022-09
         summary: Promoted from Associate Engineer within six months. Led the R&D team on commercial AI products for clients in the USA, UK, and Singapore.
         highlights:
-          - "HeHealth intelligent digital health platform (Python, PyTorch, Flask, AWS): Led back-end and database engineering across doctor/admin portals and mobile app; designed a semi-serverless AWS architecture and co-developed the CNN, saliency maps, and reasoning engine."
+          - "HeHealth intelligent male STD support platform (Python, PyTorch, Flask, AWS): Led back-end and database engineering across doctor/admin portals and mobile app; designed a semi-serverless AWS architecture and co-developed the CNN, saliency maps, and reasoning system."
           - "Inspective property inspection platform (Python, TensorFlow, Django, AWS): Led back-end development and deployed a custom defect-detection CNN on AWS."
+          - "Dr Dok AI form scanning and extraction (OpenCV, Google and Azure OCR APIs): Worked on an application that scans hand-filled paper forms such as offline bank account-opening and KYC forms, using OpenCV to crop the handwritten sections and Google and Azure OCR APIs to extract their information."
           - "Recommender system for fabrics and elastics (Python, PyTorch, FastAPI, AWS): Initiated and led R&D on fabric classification and recommendation for Stretchline."
 
       - company: Rootcode Labs
@@ -115,15 +116,15 @@ cv:
     Skills:
       - name: AI, Machine Learning & Data Science
         icon: fa-solid fa-brain
-        keywords: "PyTorch, TensorFlow, Compact LLMs (SFT, LoRA/QLoRA, GRPO RL, Execution-Grounded Inference), Explainable AI (XAI), Computer Vision, CNNs"
+        keywords: "PyTorch, TensorFlow, TensorFlow.js, Compact LLMs (SFT, LoRA/QLoRA, GRPO RL, Execution-Grounded Inference), Explainable AI (XAI), Computer Vision (OpenCV), OCR, CNNs"
 
       - name: Programming, Embedded & Software Engineering
         icon: fa-solid fa-code
-        keywords: "Python, C++, C#, Embedded C (STM32), TypeScript/JavaScript, Java, Swift, FastAPI, Django, Flask, ReactJS, MVVM, Git, Docker"
+        keywords: "Python, C++, C#, Embedded C (STM32), TypeScript/JavaScript, Java, Swift (iOS), FastAPI, Django, Flask, ReactJS, MVVM, Docker, Git, GitHub, Bitbucket, Jira"
 
       - name: Cloud & Databases
         icon: fa-solid fa-cloud
-        keywords: "AWS, GCP, Azure, PostgreSQL, MySQL, Serverless & Microservice Architectures"
+        keywords: "AWS, GCP, Azure, IBM Watson, PostgreSQL, MySQL, Serverless & Microservice Architectures"
 
     Certificates:
       - name: Deep Learning Specialisation
