@@ -32,7 +32,7 @@ My PhD at Nottingham Trent University focuses on transitional learners, students
 
 Before the PhD, I led the R&D team at BooleenLab (formerly BooleanLabs) in Colombo, building commercial AI products for clients in the US, UK and Singapore. At Ensera Design (formerly Kinneir Dufort) in Bristol, I built the back end for AI-assisted breast cancer diagnosis, an AI classifier deployed across 80 Windows IoT kiosks, and embedded C/C++ drivers for STM32 microcontrollers.
 
-I work mainly in Python, PyTorch, and C++, from mathematical formulation through to production deployment. Next, I want to take explainable, verifiable AI onto edge hardware and small robots. I will complete my PhD in late 2027 and am looking for research-focused roles in the UK from autumn 2027.
+I work mainly in Python, PyTorch, and C++, from mathematical formulation through to production deployment. Next, I want to take explainable, verifiable AI onto edge hardware and small robots. I am completing my PhD in 2027 and am open to research and applied AI roles in the UK.
 
 **Research interests**:
 
